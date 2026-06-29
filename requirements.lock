@@ -1,0 +1,21 @@
+# 教材直接依賴鎖定快照（2026-06-23）。
+# 安裝：python -m pip install -r requirements.lock
+numpy==2.5.0
+pandas==3.0.3
+scikit-learn==1.9.0
+torch==2.12.1
+transformers==5.12.1
+datasets==5.0.0
+tokenizers==0.23.1
+sentencepiece==0.2.1
+sacrebleu==2.6.0
+evaluate==0.4.6
+peft==0.19.1
+accelerate==1.14.0
+jupyterlab==4.6.0
+fastapi==0.138.0
+gradio==6.19.0
+PyYAML==6.0.2
+uvicorn==0.35.0
+pytest==9.0.2
+httpx==0.28.1

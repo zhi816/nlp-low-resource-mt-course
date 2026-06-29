@@ -1,0 +1,19 @@
+source_lang: en
+target_lang: sw
+source_name: English
+target_name: Kiswahili
+dataset_name: Helsinki-NLP/opus-100
+dataset_config: en-sw
+source_column: en
+target_column: sw
+model_name: Helsinki-NLP/opus-mt-en-sw
+nllb_model_name: facebook/nllb-200-distilled-600M
+nllb_source_code: eng_Latn
+nllb_target_code: swh_Latn
+max_samples: 2000
+max_length: 128
+seed: 42
+batch_size: 8
+epochs: 1
+output_dir: outputs/en_sw
+

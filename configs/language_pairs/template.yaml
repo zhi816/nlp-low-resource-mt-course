@@ -1,0 +1,20 @@
+# 複製此檔後修改；不可把語言代碼寫死在程式內。
+source_lang: xx
+target_lang: yy
+source_name: 來源語言
+target_name: 目標語言
+dataset_name: 資料集識別碼或 local
+dataset_config: null
+source_column: source
+target_column: target
+model_name: 預訓練模型識別碼
+nllb_model_name: facebook/nllb-200-distilled-600M
+nllb_source_code: xxx_Script
+nllb_target_code: yyy_Script
+max_samples: 2000
+max_length: 128
+seed: 42
+batch_size: 8
+epochs: 1
+output_dir: outputs/custom
+
